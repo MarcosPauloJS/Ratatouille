@@ -1,5 +1,5 @@
 -- GERADO por receitas/gerar_receitas_mod.py. Não edite à mão.
--- Categorias de ingrediente da aba Todas. itens: exemplos que valem exatamente isso.
+-- Categorias de ingrediente da aba Grimório. itens: exemplos que valem exatamente isso.
 return {
   { id = "carne", nome = "Carne", tag = "meat", valor = 1, itens = {"meat", "plantmeat", "trunk_summer", "trunk_winter"} },
   { id = "meio_carne", nome = "Meia carne", tag = "meat", valor = 0.5, itens = {"smallmeat", "batwing", "drumstick", "froglegs", "batnose", "mole"} },

@@ -3,6 +3,9 @@
 Este documento explica a otimização aplicada no mod **Ratatouille** (na época chamado Listar Geladeira) para que ele
 não derrube o FPS de quem hospeda o mundo, principalmente em PCs mais fracos.
 
+> **Nota:** o texto é da época em que o mod rodava no servidor. Hoje ele roda só no cliente e não
+> varre mais o mundo inteiro nem usa RPC próprio, mas a divisão por tempo descrita aqui é a mesma.
+
 **Resumo:** a quantidade total de trabalho **não mudou**: continua em ~360 ms de CPU no
 pior caso. O que mudou foi **como esse trabalho é dividido entre os frames**. Antes, o mod
 dividia por *quantidade* (300 combinações por frame) e fazia a varredura do mundo de uma
@@ -277,3 +280,15 @@ CLIENTE
 ```
 
 Para experimentar outro orçamento, mude `ORCAMENTO_FRAME` no `modmain.lua` e rode de novo.
+
+---
+
+## 8. Combinações compactas (`geladeira_combinacoes.lua`)
+
+- **Testar uma vez por conjunto de tipos.** O teste com as regras do jogo só depende de QUAIS ingredientes há. Mudou só a
+  quantidade: refaz a conta das porções. Nada mudou (abrir o livro de novo): não calcula nada.
+- **Grupos por prato.** Itens que podem ser trocados sem mudar nenhum resultado viram um grupo. Isso sai dos próprios
+  resultados, então não há lista de exceções para manter. `teste_mod.lua` compara tudo com a força bruta.
+- **Versões sob demanda.** A lista só é montada ao abrir e mostra as 10 melhores.
+
+Simulado, com 24 tipos: memória das combinações de 13,4 MB para 0,1 MB; abrir Almôndegas de ~44 ms para ~8 ms.

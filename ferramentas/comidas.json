@@ -1,0 +1,3992 @@
+{
+ "acorn": {
+  "h": 1,
+  "u": 9.38,
+  "s": 0,
+  "ty": "RAW"
+ },
+ "acorn_cooked": {
+  "h": 1,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "ancientfruit_gem": {
+  "h": 10,
+  "u": 3,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "ancientfruit_nightvision_cooked": {
+  "h": -3,
+  "u": 18.75,
+  "s": -5,
+  "ty": "GENERIC"
+ },
+ "antchovies": {
+  "h": 0,
+  "u": 9.38,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "ash": {
+  "h": 20,
+  "u": 20,
+  "s": 0,
+  "ty": "BURNT"
+ },
+ "asparagus": {
+  "h": 3,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "asparagus_cooked": {
+  "h": 3,
+  "u": 25,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "asparagus_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "asparagussoup": {
+  "h": 20,
+  "u": 18.75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "asparagussoup_spice_chili": {
+  "h": 20,
+  "u": 18.75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "asparagussoup_spice_garlic": {
+  "h": 20,
+  "u": 18.75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "asparagussoup_spice_salt": {
+  "h": 20,
+  "u": 18.75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "asparagussoup_spice_sugar": {
+  "h": 20,
+  "u": 18.75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "baconeggs": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "baconeggs_spice_chili": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "baconeggs_spice_garlic": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "baconeggs_spice_salt": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "baconeggs_spice_sugar": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bananajuice": {
+  "h": 8,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "bananajuice_spice_chili": {
+  "h": 8,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "bananajuice_spice_garlic": {
+  "h": 8,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "bananajuice_spice_salt": {
+  "h": 8,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "bananajuice_spice_sugar": {
+  "h": 8,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "bananapop": {
+  "h": 20,
+  "u": 12.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "bananapop_spice_chili": {
+  "h": 20,
+  "u": 12.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "bananapop_spice_garlic": {
+  "h": 20,
+  "u": 12.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "bananapop_spice_salt": {
+  "h": 20,
+  "u": 12.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "bananapop_spice_sugar": {
+  "h": 20,
+  "u": 12.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "barnacle": {
+  "h": 0,
+  "u": 12.5,
+  "s": -5,
+  "ty": "MEAT"
+ },
+ "barnacle_cooked": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "barnaclepita": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "barnaclepita_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "barnaclepita_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "barnaclepita_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "barnaclepita_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "barnaclestuffedfishhead": {
+  "h": 20,
+  "u": 75,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "barnaclestuffedfishhead_spice_chili": {
+  "h": 20,
+  "u": 75,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "barnaclestuffedfishhead_spice_garlic": {
+  "h": 20,
+  "u": 75,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "barnaclestuffedfishhead_spice_salt": {
+  "h": 20,
+  "u": 75,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "barnaclestuffedfishhead_spice_sugar": {
+  "h": 20,
+  "u": 75,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "barnaclesushi": {
+  "h": 40,
+  "u": 37.5,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "barnaclesushi_spice_chili": {
+  "h": 40,
+  "u": 37.5,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "barnaclesushi_spice_garlic": {
+  "h": 40,
+  "u": 37.5,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "barnaclesushi_spice_salt": {
+  "h": 40,
+  "u": 37.5,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "barnaclesushi_spice_sugar": {
+  "h": 40,
+  "u": 37.5,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "barnaclinguine": {
+  "h": 30,
+  "u": 75,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "barnaclinguine_spice_chili": {
+  "h": 30,
+  "u": 75,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "barnaclinguine_spice_garlic": {
+  "h": 30,
+  "u": 75,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "barnaclinguine_spice_salt": {
+  "h": 30,
+  "u": 75,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "barnaclinguine_spice_sugar": {
+  "h": 30,
+  "u": 75,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "batnose": {
+  "h": 3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "batnose_cooked": {
+  "h": 8,
+  "u": 18.75,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "batwing": {
+  "h": 3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "batwing_cooked": {
+  "h": 8,
+  "u": 18.75,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "beefalofeed": {
+  "h": 15,
+  "u": 100,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "beefalofeed_spice_chili": {
+  "h": 15,
+  "u": 100,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "beefalofeed_spice_garlic": {
+  "h": 15,
+  "u": 100,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "beefalofeed_spice_salt": {
+  "h": 15,
+  "u": 100,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "beefalofeed_spice_sugar": {
+  "h": 15,
+  "u": 100,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "beefalotreat": {
+  "h": 75,
+  "u": 25,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "beefalotreat_spice_chili": {
+  "h": 75,
+  "u": 25,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "beefalotreat_spice_garlic": {
+  "h": 75,
+  "u": 25,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "beefalotreat_spice_salt": {
+  "h": 75,
+  "u": 25,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "beefalotreat_spice_sugar": {
+  "h": 75,
+  "u": 25,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "berries": {
+  "h": 0,
+  "u": 9.38,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "berries_cooked": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "berries_juicy": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "berries_juicy_cooked": {
+  "h": 3,
+  "u": 18.75,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "bird_egg": {
+  "h": 0,
+  "u": 9.38,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "bird_egg_cooked": {
+  "h": 0,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "blue_cap": {
+  "h": 20,
+  "u": 12.5,
+  "s": -15,
+  "ty": "VEGGIE"
+ },
+ "blue_cap_cooked": {
+  "h": -3,
+  "u": 0,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "bluegem": {
+  "h": 10,
+  "u": 5,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "boards": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "boatfragment03": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "boatfragment04": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "boatfragment05": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "boatpatch_kelp": {
+  "h": 0,
+  "u": 0,
+  "s": -15,
+  "ty": "VEGGIE"
+ },
+ "bonesoup": {
+  "h": 32,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bonesoup_spice_chili": {
+  "h": 32,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bonesoup_spice_garlic": {
+  "h": 32,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bonesoup_spice_salt": {
+  "h": 32,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bonesoup_spice_sugar": {
+  "h": 32,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bonestew": {
+  "h": 12,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bonestew_spice_chili": {
+  "h": 12,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bonestew_spice_garlic": {
+  "h": 12,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bonestew_spice_salt": {
+  "h": 12,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bonestew_spice_sugar": {
+  "h": 12,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bunnystew": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bunnystew_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bunnystew_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bunnystew_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "bunnystew_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "butter": {
+  "h": 40,
+  "u": 25,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "butterflymuffin": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "butterflymuffin_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "butterflymuffin_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "butterflymuffin_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "butterflymuffin_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "butterflywings": {
+  "h": 8,
+  "u": 9.38,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "cactus_flower": {
+  "h": 8,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "cactus_meat": {
+  "h": -3,
+  "u": 12.5,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "cactus_meat_cooked": {
+  "h": 1,
+  "u": 12.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "californiaroll": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "californiaroll_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "californiaroll_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "californiaroll_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "californiaroll_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "carnival_gametoken": {
+  "h": 10,
+  "u": 2,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "carnivalfood_corntea": {
+  "h": 0,
+  "u": 9.38,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "carrot": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "carrot_cooked": {
+  "h": 3,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "carrot_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "cave_banana": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "cave_banana_cooked": {
+  "h": 3,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "ceviche": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "ceviche_spice_chili": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "ceviche_spice_garlic": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "ceviche_spice_salt": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "ceviche_spice_sugar": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "charcoal": {
+  "h": 20,
+  "u": 20,
+  "s": 0,
+  "ty": "BURNT"
+ },
+ "chumpiece": {
+  "h": 10,
+  "u": 10,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "cookedmandrake": {
+  "h": 100,
+  "u": 150,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "cookedmeat": {
+  "h": 3,
+  "u": 25,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "cookedmonstermeat": {
+  "h": -3,
+  "u": 18.75,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "cookedsmallmeat": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "corn": {
+  "h": 3,
+  "u": 25,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "corn_cooked": {
+  "h": 3,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "corn_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "crumbs": {
+  "h": 0,
+  "u": 1,
+  "s": 0,
+  "ty": "GOODIES"
+ },
+ "cutgrass": {
+  "h": 1,
+  "u": 4.69,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "cutlichen": {
+  "h": 3,
+  "u": 12.5,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "cutreeds": {
+  "h": 1,
+  "u": 4.69,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "deerclops_eyeball": {
+  "h": 60,
+  "u": 75,
+  "s": -15,
+  "ty": "MEAT"
+ },
+ "dragonchilisalad": {
+  "h": -3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "dragonchilisalad_spice_chili": {
+  "h": -3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "dragonchilisalad_spice_garlic": {
+  "h": -3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "dragonchilisalad_spice_salt": {
+  "h": -3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "dragonchilisalad_spice_sugar": {
+  "h": -3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "dragonfruit": {
+  "h": 3,
+  "u": 9.38,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "dragonfruit_cooked": {
+  "h": 20,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "dragonfruit_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "dragonpie": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "dragonpie_spice_chili": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "dragonpie_spice_garlic": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "dragonpie_spice_salt": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "dragonpie_spice_sugar": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "driftwood_log": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "drumstick": {
+  "h": 0,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "drumstick_cooked": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "durian": {
+  "h": -3,
+  "u": 25,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "durian_cooked": {
+  "h": 0,
+  "u": 25,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "durian_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "dustmeringue": {
+  "h": 10,
+  "u": 12.5,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "eel": {
+  "h": 3,
+  "u": 9.38,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "eel_cooked": {
+  "h": 8,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "eggplant": {
+  "h": 8,
+  "u": 25,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "eggplant_cooked": {
+  "h": 20,
+  "u": 25,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "eggplant_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "fig": {
+  "h": 0,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "fig_cooked": {
+  "h": 1,
+  "u": 18.75,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "figatoni": {
+  "h": 30,
+  "u": 56.25,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "figatoni_spice_chili": {
+  "h": 30,
+  "u": 56.25,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "figatoni_spice_garlic": {
+  "h": 30,
+  "u": 56.25,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "figatoni_spice_salt": {
+  "h": 30,
+  "u": 56.25,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "figatoni_spice_sugar": {
+  "h": 30,
+  "u": 56.25,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "figkabab": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "figkabab_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "figkabab_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "figkabab_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "figkabab_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "firenettles": {
+  "h": -3,
+  "u": 0,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "firenettles_dried": {
+  "h": -3,
+  "u": 0,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "fish": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "fish_cooked": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "fishmeat": {
+  "h": 8,
+  "u": 25,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "fishmeat_cooked": {
+  "h": 8,
+  "u": 25,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "fishmeat_dried": {
+  "h": 30,
+  "u": 25,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "fishmeat_small": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "fishmeat_small_cooked": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "fishmeat_small_dried": {
+  "h": 15,
+  "u": 12.5,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "fishsticks": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "fishsticks_spice_chili": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "fishsticks_spice_garlic": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "fishsticks_spice_salt": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "fishsticks_spice_sugar": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "fishtacos": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "fishtacos_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "fishtacos_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "fishtacos_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "fishtacos_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "flint": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "flowersalad": {
+  "h": 40,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "flowersalad_spice_chili": {
+  "h": 40,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "flowersalad_spice_garlic": {
+  "h": 40,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "flowersalad_spice_salt": {
+  "h": 40,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "flowersalad_spice_sugar": {
+  "h": 40,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "foliage": {
+  "h": 1,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "foliage_dried": {
+  "h": 1,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "forgetmelots": {
+  "h": 0,
+  "u": 0,
+  "s": 1,
+  "ty": "VEGGIE"
+ },
+ "forgetmelots_dried": {
+  "h": 1,
+  "u": 0,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "freshfruitcrepes": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "freshfruitcrepes_spice_chili": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "freshfruitcrepes_spice_garlic": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "freshfruitcrepes_spice_salt": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "freshfruitcrepes_spice_sugar": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "frogfishbowl": {
+  "h": 20,
+  "u": 37.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "frogfishbowl_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "frogfishbowl_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "frogfishbowl_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "frogfishbowl_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "frogglebunwich": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "frogglebunwich_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "frogglebunwich_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "frogglebunwich_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "frogglebunwich_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "froglegs": {
+  "h": 0,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "froglegs_cooked": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "frognewton": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "frognewton_spice_chili": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "frognewton_spice_garlic": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "frognewton_spice_salt": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "frognewton_spice_sugar": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "frozenbananadaiquiri": {
+  "h": 30,
+  "u": 18.75,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "frozenbananadaiquiri_spice_chili": {
+  "h": 30,
+  "u": 18.75,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "frozenbananadaiquiri_spice_garlic": {
+  "h": 30,
+  "u": 18.75,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "frozenbananadaiquiri_spice_salt": {
+  "h": 30,
+  "u": 18.75,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "frozenbananadaiquiri_spice_sugar": {
+  "h": 30,
+  "u": 18.75,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "fruitmedley": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "fruitmedley_spice_chili": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "fruitmedley_spice_garlic": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "fruitmedley_spice_salt": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "fruitmedley_spice_sugar": {
+  "h": 20,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "garlic": {
+  "h": 0,
+  "u": 9.38,
+  "s": -10,
+  "ty": "VEGGIE"
+ },
+ "garlic_cooked": {
+  "h": 1,
+  "u": 9.38,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "garlic_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "gazpacho": {
+  "h": 3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "gazpacho_spice_chili": {
+  "h": 3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "gazpacho_spice_garlic": {
+  "h": 3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "gazpacho_spice_salt": {
+  "h": 3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "gazpacho_spice_sugar": {
+  "h": 3,
+  "u": 25,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "gears": {
+  "h": 60,
+  "u": 75,
+  "s": 50,
+  "ty": "GEARS"
+ },
+ "glommerfuel": {
+  "h": 40,
+  "u": 9.38,
+  "s": -50,
+  "ty": "GENERIC"
+ },
+ "glowberrymousse": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "glowberrymousse_spice_chili": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "glowberrymousse_spice_garlic": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "glowberrymousse_spice_salt": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "glowberrymousse_spice_sugar": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "goatmilk": {
+  "h": 3,
+  "u": 12.5,
+  "s": 10,
+  "ty": "GENERIC"
+ },
+ "goldnugget": {
+  "h": 10,
+  "u": 2,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "green_cap": {
+  "h": 0,
+  "u": 12.5,
+  "s": -50,
+  "ty": "VEGGIE"
+ },
+ "green_cap_cooked": {
+  "h": -1,
+  "u": 0,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "greengem": {
+  "h": 10,
+  "u": 5,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "guacamole": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "guacamole_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "guacamole_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "guacamole_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "guacamole_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "halloweencandy_1": {
+  "h": 1,
+  "u": 1,
+  "s": 1,
+  "ty": "GOODIES"
+ },
+ "halloweencandy_10": {
+  "h": 2,
+  "u": 0,
+  "s": 1,
+  "ty": "GOODIES"
+ },
+ "halloweencandy_11": {
+  "h": 1,
+  "u": 1,
+  "s": 1,
+  "ty": "GOODIES"
+ },
+ "halloweencandy_12": {
+  "h": 1,
+  "u": 2,
+  "s": 0,
+  "ty": "GOODIES"
+ },
+ "halloweencandy_13": {
+  "h": 1,
+  "u": 0,
+  "s": 2,
+  "ty": "GOODIES"
+ },
+ "halloweencandy_14": {
+  "h": 0,
+  "u": 1,
+  "s": 2,
+  "ty": "VEGGIE"
+ },
+ "halloweencandy_2": {
+  "h": 1,
+  "u": 0,
+  "s": 2,
+  "ty": "GOODIES"
+ },
+ "halloweencandy_3": {
+  "h": 1,
+  "u": 2,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "halloweencandy_4": {
+  "h": 2,
+  "u": 0,
+  "s": 1,
+  "ty": "GOODIES"
+ },
+ "halloweencandy_5": {
+  "h": 1,
+  "u": 0,
+  "s": 2,
+  "ty": "GOODIES"
+ },
+ "halloweencandy_6": {
+  "h": 2,
+  "u": 1,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "halloweencandy_7": {
+  "h": 2,
+  "u": 0,
+  "s": 1,
+  "ty": "VEGGIE"
+ },
+ "halloweencandy_8": {
+  "h": 1,
+  "u": 0,
+  "s": 2,
+  "ty": "GOODIES"
+ },
+ "halloweencandy_9": {
+  "h": 1,
+  "u": 2,
+  "s": 0,
+  "ty": "GOODIES"
+ },
+ "halloweenpotion_bravery_large": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "GOODIES"
+ },
+ "halloweenpotion_bravery_small": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "GOODIES"
+ },
+ "halloweenpotion_health_large": {
+  "h": 20,
+  "u": 0,
+  "s": 0,
+  "ty": "GOODIES"
+ },
+ "halloweenpotion_health_small": {
+  "h": 8,
+  "u": 0,
+  "s": 0,
+  "ty": "GOODIES"
+ },
+ "halloweenpotion_sanity_large": {
+  "h": 0,
+  "u": 0,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "halloweenpotion_sanity_small": {
+  "h": 0,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "hareball": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "GOODIES"
+ },
+ "hermitcrabtea_firenettles": {
+  "h": 1,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "hermitcrabtea_foliage": {
+  "h": 1,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "hermitcrabtea_forgetmelots": {
+  "h": 1,
+  "u": 0,
+  "s": 20,
+  "ty": "GOODIES"
+ },
+ "hermitcrabtea_moon_tree_blossom": {
+  "h": 1,
+  "u": 0,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "hermitcrabtea_petals": {
+  "h": 1,
+  "u": 0,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "hermitcrabtea_petals_evil": {
+  "h": 1,
+  "u": 0,
+  "s": -15,
+  "ty": "GOODIES"
+ },
+ "hermitcrabtea_succulent_picked": {
+  "h": 8,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "hermitcrabtea_tillweed": {
+  "h": 20,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "honey": {
+  "h": 3,
+  "u": 9.38,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "honeyham": {
+  "h": 30,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "honeyham_spice_chili": {
+  "h": 30,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "honeyham_spice_garlic": {
+  "h": 30,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "honeyham_spice_salt": {
+  "h": 30,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "honeyham_spice_sugar": {
+  "h": 30,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "honeynuggets": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "honeynuggets_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "honeynuggets_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "honeynuggets_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "honeynuggets_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "hotchili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "hotchili_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "hotchili_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "hotchili_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "hotchili_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "humanmeat": {
+  "h": -20,
+  "u": 12.5,
+  "s": -33,
+  "ty": "MEAT"
+ },
+ "humanmeat_cooked": {
+  "h": -3,
+  "u": 18.75,
+  "s": -33,
+  "ty": "MEAT"
+ },
+ "humanmeat_dried": {
+  "h": -3,
+  "u": 12.5,
+  "s": -15,
+  "ty": "MEAT"
+ },
+ "ice": {
+  "h": 0.5,
+  "u": 2.34,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "icecream": {
+  "h": 0,
+  "u": 25,
+  "s": 50,
+  "ty": "GOODIES"
+ },
+ "icecream_spice_chili": {
+  "h": 0,
+  "u": 25,
+  "s": 50,
+  "ty": "GOODIES"
+ },
+ "icecream_spice_garlic": {
+  "h": 0,
+  "u": 25,
+  "s": 50,
+  "ty": "GOODIES"
+ },
+ "icecream_spice_salt": {
+  "h": 0,
+  "u": 25,
+  "s": 50,
+  "ty": "GOODIES"
+ },
+ "icecream_spice_sugar": {
+  "h": 0,
+  "u": 25,
+  "s": 50,
+  "ty": "GOODIES"
+ },
+ "ipecacsyrup": {
+  "h": -20,
+  "u": 9.38,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "jammypreserves": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "jammypreserves_spice_chili": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "jammypreserves_spice_garlic": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "jammypreserves_spice_salt": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "jammypreserves_spice_sugar": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "jellybean": {
+  "h": 2,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "jellybean_spice_chili": {
+  "h": 2,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "jellybean_spice_garlic": {
+  "h": 2,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "jellybean_spice_salt": {
+  "h": 2,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "jellybean_spice_sugar": {
+  "h": 2,
+  "u": 0,
+  "s": 5,
+  "ty": "GOODIES"
+ },
+ "justeggs": {
+  "h": 3,
+  "u": 50,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "justeggs_spice_chili": {
+  "h": 3,
+  "u": 50,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "justeggs_spice_garlic": {
+  "h": 3,
+  "u": 50,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "justeggs_spice_salt": {
+  "h": 3,
+  "u": 50,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "justeggs_spice_sugar": {
+  "h": 3,
+  "u": 50,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "kabobs": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "kabobs_spice_chili": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "kabobs_spice_garlic": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "kabobs_spice_salt": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "kabobs_spice_sugar": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "kelp": {
+  "h": -1,
+  "u": 9.38,
+  "s": -10,
+  "ty": "VEGGIE"
+ },
+ "kelp_cooked": {
+  "h": 0,
+  "u": 9.38,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "kelp_dried": {
+  "h": 1,
+  "u": 9.38,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "koalefig_trunk": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "koalefig_trunk_spice_chili": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "koalefig_trunk_spice_garlic": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "koalefig_trunk_spice_salt": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "koalefig_trunk_spice_sugar": {
+  "h": 60,
+  "u": 150,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "leafloaf": {
+  "h": 8,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "leafloaf_spice_chili": {
+  "h": 8,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "leafloaf_spice_garlic": {
+  "h": 8,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "leafloaf_spice_salt": {
+  "h": 8,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "leafloaf_spice_sugar": {
+  "h": 8,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "leafymeatburger": {
+  "h": 30,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "leafymeatburger_spice_chili": {
+  "h": 30,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "leafymeatburger_spice_garlic": {
+  "h": 30,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "leafymeatburger_spice_salt": {
+  "h": 30,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "leafymeatburger_spice_sugar": {
+  "h": 30,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "leafymeatsouffle": {
+  "h": 0,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "leafymeatsouffle_spice_chili": {
+  "h": 0,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "leafymeatsouffle_spice_garlic": {
+  "h": 0,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "leafymeatsouffle_spice_salt": {
+  "h": 0,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "leafymeatsouffle_spice_sugar": {
+  "h": 0,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "lightbulb": {
+  "h": 1,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "livinglog": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "lobsterbisque": {
+  "h": 60,
+  "u": 25,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "lobsterbisque_spice_chili": {
+  "h": 60,
+  "u": 25,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "lobsterbisque_spice_garlic": {
+  "h": 60,
+  "u": 25,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "lobsterbisque_spice_salt": {
+  "h": 60,
+  "u": 25,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "lobsterbisque_spice_sugar": {
+  "h": 60,
+  "u": 25,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "lobsterdinner": {
+  "h": 60,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "lobsterdinner_spice_chili": {
+  "h": 60,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "lobsterdinner_spice_garlic": {
+  "h": 60,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "lobsterdinner_spice_salt": {
+  "h": 60,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "lobsterdinner_spice_sugar": {
+  "h": 60,
+  "u": 37.5,
+  "s": 50,
+  "ty": "MEAT"
+ },
+ "log": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "lucky_goldnugget": {
+  "h": 10,
+  "u": 2,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "mandrake": {
+  "h": 60,
+  "u": 75,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "mandrakesoup": {
+  "h": 100,
+  "u": 150,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "mandrakesoup_spice_chili": {
+  "h": 100,
+  "u": 150,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "mandrakesoup_spice_garlic": {
+  "h": 100,
+  "u": 150,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "mandrakesoup_spice_salt": {
+  "h": 100,
+  "u": 150,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "mandrakesoup_spice_sugar": {
+  "h": 100,
+  "u": 150,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "manrabbit_tail": {
+  "h": 10,
+  "u": 10,
+  "s": 0,
+  "ty": "HORRIBLE"
+ },
+ "mashedpotatoes": {
+  "h": 20,
+  "u": 37.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "mashedpotatoes_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "mashedpotatoes_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "mashedpotatoes_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "mashedpotatoes_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "meat": {
+  "h": 1,
+  "u": 25,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "meat_dried": {
+  "h": 20,
+  "u": 25,
+  "s": 15,
+  "ty": "MEAT"
+ },
+ "meatballs": {
+  "h": 3,
+  "u": 62.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "meatballs_spice_chili": {
+  "h": 3,
+  "u": 62.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "meatballs_spice_garlic": {
+  "h": 3,
+  "u": 62.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "meatballs_spice_salt": {
+  "h": 3,
+  "u": 62.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "meatballs_spice_sugar": {
+  "h": 3,
+  "u": 62.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "meatysalad": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "meatysalad_spice_chili": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "meatysalad_spice_garlic": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "meatysalad_spice_salt": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "meatysalad_spice_sugar": {
+  "h": 40,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "miasma_cloud": {
+  "h": 0,
+  "u": 37.5,
+  "s": -33,
+  "ty": "MIASMA"
+ },
+ "milkywhites": {
+  "h": 8,
+  "u": 12.5,
+  "s": -20,
+  "ty": "GENERIC"
+ },
+ "minotaurhorn": {
+  "h": 60,
+  "u": 75,
+  "s": -15,
+  "ty": "MEAT"
+ },
+ "mitegland": {
+  "h": 8,
+  "u": 18.75,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "mitegland_cooked": {
+  "h": 20,
+  "u": 25,
+  "s": -5,
+  "ty": "MEAT"
+ },
+ "monsterlasagna": {
+  "h": -20,
+  "u": 37.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "monsterlasagna_spice_chili": {
+  "h": -20,
+  "u": 37.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "monsterlasagna_spice_garlic": {
+  "h": -20,
+  "u": 37.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "monsterlasagna_spice_salt": {
+  "h": -20,
+  "u": 37.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "monsterlasagna_spice_sugar": {
+  "h": -20,
+  "u": 37.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "monstermeat": {
+  "h": -20,
+  "u": 18.75,
+  "s": -15,
+  "ty": "MEAT"
+ },
+ "monstermeat_dried": {
+  "h": -3,
+  "u": 18.75,
+  "s": -5,
+  "ty": "MEAT"
+ },
+ "monstertartare": {
+  "h": -20,
+  "u": 62.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "monstertartare_spice_chili": {
+  "h": -20,
+  "u": 62.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "monstertartare_spice_garlic": {
+  "h": -20,
+  "u": 62.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "monstertartare_spice_salt": {
+  "h": -20,
+  "u": 62.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "monstertartare_spice_sugar": {
+  "h": -20,
+  "u": 62.5,
+  "s": -20,
+  "ty": "MEAT"
+ },
+ "moon_cap": {
+  "h": 0,
+  "u": 12.5,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "moon_cap_cooked": {
+  "h": 0,
+  "u": -12.5,
+  "s": -10,
+  "ty": "VEGGIE"
+ },
+ "moon_tree_blossom": {
+  "h": 1,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "moon_tree_blossom_dried": {
+  "h": 1,
+  "u": 0,
+  "s": 10,
+  "ty": "VEGGIE"
+ },
+ "moonbutterflywings": {
+  "h": 8,
+  "u": 9.38,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "moonglass": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "LUNAR_SHARDS"
+ },
+ "moonglass_charged": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "LUNAR_SHARDS"
+ },
+ "moonrocknugget": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "moqueca": {
+  "h": 60,
+  "u": 112.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "moqueca_spice_chili": {
+  "h": 60,
+  "u": 112.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "moqueca_spice_garlic": {
+  "h": 60,
+  "u": 112.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "moqueca_spice_salt": {
+  "h": 60,
+  "u": 112.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "moqueca_spice_sugar": {
+  "h": 60,
+  "u": 112.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "mutator_dropper": {
+  "h": -3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "mutator_healer": {
+  "h": -3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "mutator_hider": {
+  "h": -3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "mutator_moon": {
+  "h": -3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "mutator_spitter": {
+  "h": -3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "mutator_warrior": {
+  "h": -3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "mutator_water": {
+  "h": -3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "nightmarepie": {
+  "h": 1,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "nightmarepie_spice_chili": {
+  "h": 1,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "nightmarepie_spice_garlic": {
+  "h": 1,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "nightmarepie_spice_salt": {
+  "h": 1,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "nightmarepie_spice_sugar": {
+  "h": 1,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "nitre": {
+  "h": 10,
+  "u": 2,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "oar": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "oar_driftwood": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "oar_monkey": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "onion": {
+  "h": 0,
+  "u": 9.38,
+  "s": -10,
+  "ty": "VEGGIE"
+ },
+ "onion_cooked": {
+  "h": 1,
+  "u": 9.38,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "onion_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "opalpreciousgem": {
+  "h": 10,
+  "u": 5,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "orangegem": {
+  "h": 10,
+  "u": 5,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "pepper": {
+  "h": -20,
+  "u": 9.38,
+  "s": -15,
+  "ty": "VEGGIE"
+ },
+ "pepper_cooked": {
+  "h": -3,
+  "u": 9.38,
+  "s": -10,
+  "ty": "VEGGIE"
+ },
+ "pepper_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "pepperpopper": {
+  "h": 30,
+  "u": 25,
+  "s": -5,
+  "ty": "MEAT"
+ },
+ "pepperpopper_spice_chili": {
+  "h": 30,
+  "u": 25,
+  "s": -5,
+  "ty": "MEAT"
+ },
+ "pepperpopper_spice_garlic": {
+  "h": 30,
+  "u": 25,
+  "s": -5,
+  "ty": "MEAT"
+ },
+ "pepperpopper_spice_salt": {
+  "h": 30,
+  "u": 25,
+  "s": -5,
+  "ty": "MEAT"
+ },
+ "pepperpopper_spice_sugar": {
+  "h": 30,
+  "u": 25,
+  "s": -5,
+  "ty": "MEAT"
+ },
+ "perogies": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "perogies_spice_chili": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "perogies_spice_garlic": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "perogies_spice_salt": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "perogies_spice_sugar": {
+  "h": 40,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "petals": {
+  "h": 1,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "petals_dried": {
+  "h": 1,
+  "u": 0,
+  "s": 1,
+  "ty": "VEGGIE"
+ },
+ "petals_evil": {
+  "h": 0,
+  "u": 0,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "petals_evil_dried": {
+  "h": 1,
+  "u": 0,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "phlegm": {
+  "h": 0,
+  "u": 12.5,
+  "s": -15,
+  "ty": "GENERIC"
+ },
+ "pigskin": {
+  "h": 10,
+  "u": 10,
+  "s": 0,
+  "ty": "HORRIBLE"
+ },
+ "plantmeat": {
+  "h": 0,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "plantmeat_cooked": {
+  "h": 1,
+  "u": 18.75,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "pomegranate": {
+  "h": 3,
+  "u": 9.38,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "pomegranate_cooked": {
+  "h": 20,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "pomegranate_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "pondeel": {
+  "h": 3,
+  "u": 9.38,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "pondfish": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "potato": {
+  "h": -3,
+  "u": 12.5,
+  "s": -5,
+  "ty": "VEGGIE"
+ },
+ "potato_cooked": {
+  "h": 20,
+  "u": 25,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "potato_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "potatosouffle": {
+  "h": 20,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "potatosouffle_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "potatosouffle_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "potatosouffle_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "potatosouffle_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "potatotornado": {
+  "h": 3,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "potatotornado_spice_chili": {
+  "h": 3,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "potatotornado_spice_garlic": {
+  "h": 3,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "potatotornado_spice_salt": {
+  "h": 3,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "potatotornado_spice_sugar": {
+  "h": 3,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "powcake": {
+  "h": -3,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "powcake_spice_chili": {
+  "h": -3,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "powcake_spice_garlic": {
+  "h": -3,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "powcake_spice_salt": {
+  "h": -3,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "powcake_spice_sugar": {
+  "h": -3,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "pumpkin": {
+  "h": 3,
+  "u": 37.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "pumpkin_cooked": {
+  "h": 8,
+  "u": 37.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "pumpkin_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "pumpkincookie": {
+  "h": 0,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "pumpkincookie_spice_chili": {
+  "h": 0,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "pumpkincookie_spice_garlic": {
+  "h": 0,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "pumpkincookie_spice_salt": {
+  "h": 0,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "pumpkincookie_spice_sugar": {
+  "h": 0,
+  "u": 37.5,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "purplegem": {
+  "h": 10,
+  "u": 5,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "ratatouille": {
+  "h": 3,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "ratatouille_spice_chili": {
+  "h": 3,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "ratatouille_spice_garlic": {
+  "h": 3,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "ratatouille_spice_salt": {
+  "h": 3,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "ratatouille_spice_sugar": {
+  "h": 3,
+  "u": 25,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "red_cap": {
+  "h": -20,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "red_cap_cooked": {
+  "h": 1,
+  "u": 0,
+  "s": -10,
+  "ty": "VEGGIE"
+ },
+ "redgem": {
+  "h": 10,
+  "u": 5,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "refined_dust": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "rock_avocado_fruit_ripe": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "rock_avocado_fruit_ripe_cooked": {
+  "h": 3,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "rocks": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "rottenegg": {
+  "h": -1,
+  "u": -10,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "royal_jelly": {
+  "h": 40,
+  "u": 12.5,
+  "s": 15,
+  "ty": "GENERIC"
+ },
+ "salsa": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "salsa_spice_chili": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "salsa_spice_garlic": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "salsa_spice_salt": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "salsa_spice_sugar": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "saltrock": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "seafoodgumbo": {
+  "h": 40,
+  "u": 37.5,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "seafoodgumbo_spice_chili": {
+  "h": 40,
+  "u": 37.5,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "seafoodgumbo_spice_garlic": {
+  "h": 40,
+  "u": 37.5,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "seafoodgumbo_spice_salt": {
+  "h": 40,
+  "u": 37.5,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "seafoodgumbo_spice_sugar": {
+  "h": 40,
+  "u": 37.5,
+  "s": 20,
+  "ty": "MEAT"
+ },
+ "seeds": {
+  "h": 0,
+  "u": 4.69,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "seeds_cooked": {
+  "h": 1,
+  "u": 4.69,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "shroombait": {
+  "h": -20,
+  "u": 18.75,
+  "s": -15,
+  "ty": "MEAT"
+ },
+ "shroombait_spice_chili": {
+  "h": -20,
+  "u": 18.75,
+  "s": -15,
+  "ty": "MEAT"
+ },
+ "shroombait_spice_garlic": {
+  "h": -20,
+  "u": 18.75,
+  "s": -15,
+  "ty": "MEAT"
+ },
+ "shroombait_spice_salt": {
+  "h": -20,
+  "u": 18.75,
+  "s": -15,
+  "ty": "MEAT"
+ },
+ "shroombait_spice_sugar": {
+  "h": -20,
+  "u": 18.75,
+  "s": -15,
+  "ty": "MEAT"
+ },
+ "shroomcake": {
+  "h": 0,
+  "u": 25,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "shroomcake_spice_chili": {
+  "h": 0,
+  "u": 25,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "shroomcake_spice_garlic": {
+  "h": 0,
+  "u": 25,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "shroomcake_spice_salt": {
+  "h": 0,
+  "u": 25,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "shroomcake_spice_sugar": {
+  "h": 0,
+  "u": 25,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "slingshotammo_dreadstone": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "slingshotammo_freeze": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "slingshotammo_gold": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "slingshotammo_marble": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "slingshotammo_rock": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "slingshotammo_slow": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "slingshotammo_thulecite": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "slurper_pelt": {
+  "h": 10,
+  "u": 10,
+  "s": 0,
+  "ty": "HORRIBLE"
+ },
+ "smallmeat": {
+  "h": 0,
+  "u": 12.5,
+  "s": -10,
+  "ty": "MEAT"
+ },
+ "smallmeat_dried": {
+  "h": 8,
+  "u": 12.5,
+  "s": 10,
+  "ty": "MEAT"
+ },
+ "spoiled_food": {
+  "h": -1,
+  "u": -10,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "stuffedeggplant": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "stuffedeggplant_spice_chili": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "stuffedeggplant_spice_garlic": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "stuffedeggplant_spice_salt": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "stuffedeggplant_spice_sugar": {
+  "h": 3,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "succulent_picked": {
+  "h": 1,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "succulent_picked_dried": {
+  "h": 8,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "surfnturf": {
+  "h": 60,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "surfnturf_spice_chili": {
+  "h": 60,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "surfnturf_spice_garlic": {
+  "h": 60,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "surfnturf_spice_salt": {
+  "h": 60,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "surfnturf_spice_sugar": {
+  "h": 60,
+  "u": 37.5,
+  "s": 33,
+  "ty": "MEAT"
+ },
+ "sweettea": {
+  "h": 3,
+  "u": 0,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "sweettea_spice_chili": {
+  "h": 3,
+  "u": 0,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "sweettea_spice_garlic": {
+  "h": 3,
+  "u": 0,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "sweettea_spice_salt": {
+  "h": 3,
+  "u": 0,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "sweettea_spice_sugar": {
+  "h": 3,
+  "u": 0,
+  "s": 15,
+  "ty": "VEGGIE"
+ },
+ "taffy": {
+  "h": -3,
+  "u": 25,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "taffy_spice_chili": {
+  "h": -3,
+  "u": 25,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "taffy_spice_garlic": {
+  "h": -3,
+  "u": 25,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "taffy_spice_salt": {
+  "h": -3,
+  "u": 25,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "taffy_spice_sugar": {
+  "h": -3,
+  "u": 25,
+  "s": 15,
+  "ty": "GOODIES"
+ },
+ "tallbirdegg": {
+  "h": 3,
+  "u": 25,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "tallbirdegg_cooked": {
+  "h": 0,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "tallbirdegg_cracked": {
+  "h": 3,
+  "u": 25,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "talleggs": {
+  "h": 60,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "talleggs_spice_chili": {
+  "h": 60,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "talleggs_spice_garlic": {
+  "h": 60,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "talleggs_spice_salt": {
+  "h": 60,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "talleggs_spice_sugar": {
+  "h": 60,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "thulecite": {
+  "h": 10,
+  "u": 3,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "thulecite_pieces": {
+  "h": 10,
+  "u": 1,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "tillweed": {
+  "h": 1,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "tillweed_dried": {
+  "h": 8,
+  "u": 0,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "tomato": {
+  "h": 3,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "tomato_cooked": {
+  "h": 20,
+  "u": 12.5,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "tomato_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "trailmix": {
+  "h": 30,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "trailmix_spice_chili": {
+  "h": 30,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "trailmix_spice_garlic": {
+  "h": 30,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "trailmix_spice_salt": {
+  "h": 30,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "trailmix_spice_sugar": {
+  "h": 30,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "tree_rock_seed": {
+  "h": 1,
+  "u": 9.38,
+  "s": 0,
+  "ty": "RAW"
+ },
+ "trunk_cooked": {
+  "h": 40,
+  "u": 75,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "trunk_summer": {
+  "h": 30,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "trunk_winter": {
+  "h": 30,
+  "u": 37.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "turkeydinner": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "turkeydinner_spice_chili": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "turkeydinner_spice_garlic": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "turkeydinner_spice_salt": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "turkeydinner_spice_sugar": {
+  "h": 20,
+  "u": 75,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "twigs": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "ROUGHAGE"
+ },
+ "unagi": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "unagi_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "unagi_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "unagi_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "unagi_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "veggieomlet": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "veggieomlet_spice_chili": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "veggieomlet_spice_garlic": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "veggieomlet_spice_salt": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "veggieomlet_spice_sugar": {
+  "h": 20,
+  "u": 37.5,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "vegstinger": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "vegstinger_spice_chili": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "vegstinger_spice_garlic": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "vegstinger_spice_salt": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "vegstinger_spice_sugar": {
+  "h": 3,
+  "u": 25,
+  "s": 33,
+  "ty": "VEGGIE"
+ },
+ "voltgoatjelly": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "voltgoatjelly_spice_chili": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "voltgoatjelly_spice_garlic": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "voltgoatjelly_spice_salt": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "voltgoatjelly_spice_sugar": {
+  "h": 3,
+  "u": 37.5,
+  "s": 10,
+  "ty": "GOODIES"
+ },
+ "waffles": {
+  "h": 60,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "waffles_spice_chili": {
+  "h": 60,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "waffles_spice_garlic": {
+  "h": 60,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "waffles_spice_salt": {
+  "h": 60,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "waffles_spice_sugar": {
+  "h": 60,
+  "u": 37.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "watermelon": {
+  "h": 3,
+  "u": 12.5,
+  "s": 5,
+  "ty": "VEGGIE"
+ },
+ "watermelon_cooked": {
+  "h": 1,
+  "u": 12.5,
+  "s": 7.5,
+  "ty": "VEGGIE"
+ },
+ "watermelon_seeds": {
+  "h": 0.5,
+  "u": 9.38,
+  "s": 0,
+  "ty": "SEEDS"
+ },
+ "watermelonicle": {
+  "h": 3,
+  "u": 12.5,
+  "s": 20,
+  "ty": "VEGGIE"
+ },
+ "watermelonicle_spice_chili": {
+  "h": 3,
+  "u": 12.5,
+  "s": 20,
+  "ty": "VEGGIE"
+ },
+ "watermelonicle_spice_garlic": {
+  "h": 3,
+  "u": 12.5,
+  "s": 20,
+  "ty": "VEGGIE"
+ },
+ "watermelonicle_spice_salt": {
+  "h": 3,
+  "u": 12.5,
+  "s": 20,
+  "ty": "VEGGIE"
+ },
+ "watermelonicle_spice_sugar": {
+  "h": 3,
+  "u": 12.5,
+  "s": 20,
+  "ty": "VEGGIE"
+ },
+ "wereitem_beaver": {
+  "h": 10,
+  "u": 25,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "wereitem_goose": {
+  "h": 10,
+  "u": 25,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "wereitem_moose": {
+  "h": 10,
+  "u": 25,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "wetgoop": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "wetgoop_spice_chili": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "wetgoop_spice_garlic": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "wetgoop_spice_salt": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "wetgoop_spice_sugar": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "winter_food1": {
+  "h": 0,
+  "u": 3,
+  "s": 1,
+  "ty": "GOODIES"
+ },
+ "winter_food2": {
+  "h": 0,
+  "u": 2,
+  "s": 2,
+  "ty": "GOODIES"
+ },
+ "winter_food3": {
+  "h": 2,
+  "u": 0,
+  "s": 2,
+  "ty": "GOODIES"
+ },
+ "winter_food4": {
+  "h": -2,
+  "u": 6,
+  "s": -2,
+  "ty": "VEGGIE"
+ },
+ "winter_food5": {
+  "h": 1,
+  "u": 2,
+  "s": 1,
+  "ty": "GOODIES"
+ },
+ "winter_food6": {
+  "h": 0,
+  "u": 4,
+  "s": 0,
+  "ty": "VEGGIE"
+ },
+ "winter_food7": {
+  "h": 2,
+  "u": 0,
+  "s": 1,
+  "ty": "VEGGIE"
+ },
+ "winter_food8": {
+  "h": 1,
+  "u": 0,
+  "s": 2,
+  "ty": "GOODIES"
+ },
+ "winter_food9": {
+  "h": 0,
+  "u": 3,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "wintersfeastfuel": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "GENERIC"
+ },
+ "wobster_sheller_dead": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "wobster_sheller_dead_cooked": {
+  "h": 1,
+  "u": 12.5,
+  "s": 0,
+  "ty": "MEAT"
+ },
+ "woby_treat": {
+  "h": -1,
+  "u": 9.38,
+  "s": -5,
+  "ty": "MEAT"
+ },
+ "wormlight": {
+  "h": 11,
+  "u": 25,
+  "s": -10,
+  "ty": "VEGGIE"
+ },
+ "wormlight_lesser": {
+  "h": 3,
+  "u": 12.5,
+  "s": -10,
+  "ty": "VEGGIE"
+ },
+ "wx78_foodbrick": {
+  "h": 1,
+  "u": 0,
+  "s": 0,
+  "ty": "RAW"
+ },
+ "yellowgem": {
+  "h": 10,
+  "u": 5,
+  "s": 0,
+  "ty": "ELEMENTAL"
+ },
+ "yotd_oar": {
+  "h": 0,
+  "u": 0,
+  "s": 0,
+  "ty": "WOOD"
+ },
+ "yotp_food1": {
+  "h": 12,
+  "u": 150,
+  "s": 5,
+  "ty": "MEAT"
+ },
+ "yotp_food2": {
+  "h": 0,
+  "u": 150,
+  "s": 0,
+  "ty": "HORRIBLE"
+ },
+ "yotp_food3": {
+  "h": 6,
+  "u": 75,
+  "s": 1,
+  "ty": "MEAT"
+ },
+ "yotr_food1": {
+  "h": 15,
+  "u": 75,
+  "s": 8.25,
+  "ty": "GOODIES"
+ },
+ "yotr_food2": {
+  "h": 60,
+  "u": 18.75,
+  "s": 8.25,
+  "ty": "GOODIES"
+ },
+ "yotr_food3": {
+  "h": 15,
+  "u": 18.75,
+  "s": 33,
+  "ty": "GOODIES"
+ },
+ "yotr_food4": {
+  "h": 30,
+  "u": 37.5,
+  "s": 16.5,
+  "ty": "GOODIES"
+ }
+}

@@ -1,5 +1,5 @@
 -- GERADO por receitas/gerar_receitas_mod.py a partir do cooking.lua do jogo. Não edite à mão.
--- usa: ingredientes que aparecem em alguma combinação em que o prato vence (busca da aba Todas).
+-- usa: ingredientes que aparecem em alguma combinação em que o prato vence (busca da aba Grimório).
 -- exemplo: uma combinação que funciona (a do livro de receitas do jogo, quando existe).
 -- cat: item do exemplo que pode ser trocado por qualquer outro da mesma categoria -> id (geladeira_categorias.lua).
 return {

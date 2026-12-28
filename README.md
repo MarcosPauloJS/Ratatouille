@@ -1,160 +1,136 @@
-# 🐀 Ratatouille
+<div align="center">
 
-**O livro de receitas que fica ao lado da tela no Don't Starve Together.**
+<img src="ferramentas/icones/capa_steam.png" alt="Ratatouille: um grimório de couro com uma panela no fogo" width="300">
 
-Ratatouille olha suas geladeiras, o Chester, a Bolsa Térmica e o inventário do personagem e
-responde a pergunta de todo fim de tarde: *"o que dá para cozinhar com o que eu tenho?"*
+# Ratatouille
 
-O painel abre na lateral direita, como o menu de craft, e **não pausa nem prende o personagem**:
-você continua andando, colhendo e cozinhando com ele aberto.
+**Um grimório de cozinha para o Don't Starve Together.**<br>
+Ele mostra o que dá para cozinhar com o que você tem e prepara os pratos para você.
 
----
+[**Assinar na Steam Workshop**](https://steamcommunity.com/sharedfiles/filedetails/?id=3841505024) · [Como usar](#-como-usar) · [Contribuir](#-contribuir)
+
+</div>
+
+![O livro aberto na Cozinha](docs/imagens/cozinha.png)
+
+O livro abre na lateral da tela, **sem pausar o jogo**. O personagem consulta as geladeiras por perto, você escolhe os pratos
+e ele pega os ingredientes, põe na panela e colhe, uma fila inteira de uma vez.
+
+É um mod **só do cliente**: funciona em qualquer mundo, sem instalar nada no servidor nem nos outros jogadores.
 
 ## ✨ O que ele faz
 
-| Aba | O que mostra |
-|---|---|
-| **Itens** | Tudo o que está guardado, somado de todas as geladeiras, com vida, fome e sanidade. Passe o mouse num item e as geladeiras que têm ele **brilham no mundo**. |
-| **Disponível** | Os pratos que dá para fazer **agora**: panela, fogueira e varal. Mostra **quantas panelas** dá para cozinhar com o estoque. Clique num prato para ver **todas as combinações**, da garantida para a menos provável, com os pratos que podem "roubar" a vez. |
-| **Todas** | As receitas do jogo (panela, fogueira, varal e as do Warly), com **busca por ingrediente**. Os ingredientes aparecem como **selos de categoria** (qualquer carne, qualquer legume…) quando qualquer item daquele tipo serve. |
-| **Legenda** | O que significa cada selo. Clique numa categoria para ver todos os itens que entram nela. |
+- **Mostra o que dá para fazer agora** na panela, na fogueira e no varal, e quantas vezes o estoque rende.
+- **Cozinha uma fila de pratos**: vai às geladeiras, enche as panelas, espera e colhe.
+- **Lembra o que há em cada geladeira**, com a mesma cor no livro e no mundo.
+- **Compara as versões de uma receita**, da mais garantida para a menos.
+- **Traz todas as receitas do jogo**, com busca por prato ou ingrediente, inclusive as do Warly.
+- **Segue as regras do próprio jogo**: usa o `cooking.lua` dele, então prioridades e chances são as de verdade.
+- **Três temas** e dois idiomas, português e inglês.
 
-Também tem:
-
-- **Filtros** por fonte (Geladeiras, Chester, Bolsa Térmica, Personagem) e por tipo (Panela, Fogueira, Varal, Warly);
-- **Ordenação** por vida, fome, sanidade ou nome;
-- **Reconhece o Warly**: usa o Caldeirão Portátil e as receitas exclusivas dele;
-- **Botão arrastável** para abrir o painel, que lembra onde você o deixou.
-
-As regras da panela **não são copiadas à mão**: o mod usa o próprio `cooking.lua` do jogo, então
-prioridades, pesos e empates são exatamente os do jogo.
-
-## 🎮 Como usar
-
-| Tecla | Ação |
-|---|---|
-| **L** | Abre o painel na aba **Itens** (aperte de novo para fechar) |
-| **K** | Abre o painel na aba **Disponível** |
-
-As teclas podem ser trocadas nas configurações do mod. Também dá para mostrar a lista no **chat**
-em vez do painel.
-
-### Configurações
-
-| Opção | O que faz |
-|---|---|
-| Tecla / Tecla das receitas | Quais teclas abrem o painel |
-| Mostrar em | Painel lateral ou chat |
-| Alcance | Mundo todo, perto (30) ou só a base (80) |
-| Incluir Caixa de Sal | Conta a Caixa de Sal junto com as geladeiras |
-
-### Desempenho
-
-O mod roda no **servidor** e divide o trabalho pesado em pedacinhos de no máximo ~4 ms por frame,
-então o jogo não engasga nem com geladeiras lotadas. Os detalhes estão em
-[`docs/desempenho_14ms_para_4ms.md`](docs/desempenho_14ms_para_4ms.md).
+![Os temas Pergaminho, Escuro e Sailor Moon](docs/imagens/temas.png)
 
 ## 📦 Instalação
 
-**Pela Steam Workshop** (recomendado): inscreva-se na página do mod e ative-o no seu mundo.
-<!-- TODO: link da Workshop quando for publicado -->
+**Pela Steam (recomendado):** [assine na Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3841505024) e ative em **Mods**, no menu principal.
 
-**Manual** (para testar a versão do GitHub): copie a pasta [`mod/`](mod) para
-`Don't Starve Together/mods/` com o nome `Ratatouille` e ative-a nos mods do mundo.
+**Manual, para testar a versão do GitHub:** copie a pasta [`mod/`](mod) para `Don't Starve Together/mods/` com o nome `Ratatouille` e ative em **Mods**.
+Ela pode estar à frente da versão da Workshop.
 
-> O mod precisa estar ativo no servidor e nos jogadores (`all_clients_require_mod`). Num mundo
-> com servidor dedicado, coloque-o também no `dedicated_server_mods_setup.lua`.
+> Alguns servidores proíbem mods que controlam o personagem. Respeite as regras de onde você joga.
 
-## 🧪 Rodando os testes
+## 🎮 Como usar
 
-Os testes rodam **fora do jogo**, usando os scripts reais do DST num Lua 5.1 (via
-[lupa](https://github.com/scoder/lupa)). Eles conferem o fluxo do servidor (leitura das
-geladeiras, filtros, receitas, combinações, quantidade de panelas) e a lógica da janela (abas,
-busca, ordem, colapsos, layout).
+| Tecla | O que abre |
+|---|---|
+| **L** | O livro em **Ingredientes** |
+| **K** | O livro na **Cozinha** |
 
-Você precisa de:
+A mesma tecla fecha. Também dá para clicar no livrinho no canto da tela. Os dois podem ser arrastados e lembram onde você os deixou.
 
-- o **Don't Starve Together** instalado (os testes leem `data/databundles/scripts.zip`);
-- **Python 3.10+** e o [**uv**](https://docs.astral.sh/uv/).
+### Seu primeiro prato
 
-```bash
-# na raiz do repositório
-uv run --no-project --with lupa python testes/rodar.py               # todos os testes
-uv run --no-project --with lupa python testes/rodar.py --desempenho  # mede o pior caso
-```
+1. **Abra o livro perto da cozinha.** Um círculo no chão mostra o alcance, e tudo que o mod pode usar dentro dele ganha uma cor.
+2. **Clique em Consultar**, em Ingredientes. O personagem abre cada geladeira para ver o que há nela.
+3. **Escolha um prato** na Cozinha. Ponha os ingredientes você mesmo ou clique em **Automático**.
+4. **Clique em Preparar.** Para fazer vários, use **Colocar na fila** em cada um e depois **Começar**.
 
-Na primeira execução os scripts do jogo são extraídos para `testes/scripts_do_jogo/`
-(~280 MB, ignorada pelo git). O jogo é encontrado nos lugares comuns da Steam; se o seu
-estiver em outro lugar, informe a pasta:
+### As páginas
 
-```bash
-DST_DIR="/caminho/para/Don't Starve Together" uv run --no-project --with lupa python testes/rodar.py
-```
+| Aba | O que mostra |
+|---|---|
+| **Ingredientes** | O que há em cada geladeira e com você. Passe o mouse para ver vida, fome, sanidade e onde o item está. |
+| **Cozinha** | O que dá para fazer agora e a receita escolhida. |
+| **Grimório** | Todas as receitas, com busca, filtros e ordenação. **Preparar esta** leva à Cozinha. |
+| **Legenda** | O que cada selo e cada sinal quer dizer. Clique num selo para ver os itens dele. |
+| **Capa** | A capa inteira do tema. Clique para voltar à última página. |
 
-O comando termina com `TUDO OK` em cada arquivo (e código de saída 0) quando tudo passa.
+<details>
+<summary>Ver as páginas Ingredientes e Grimório</summary>
 
-### Regerando os dados e os ícones
+![Ingredientes](docs/imagens/ingredientes.png)
 
-Os arquivos em `mod/scripts/geladeira_*.lua` e `mod/images/` são **gerados** a partir do jogo
-pelas ferramentas em [`ferramentas/`](ferramentas). Rode de novo quando uma atualização do DST
-mudar receitas:
+![Grimório](docs/imagens/grimorio.png)
 
-```bash
-# receitas da panela (força bruta com as regras reais do cooking.lua; leva ~1 min)
-uv run --no-project --with lupa python ferramentas/gerar_receitas_mod.py \
-    testes/scripts_do_jogo/scripts ferramentas/panela.json mod/scripts/geladeira_receitas.lua
+</details>
 
-# fogueira e varal
-python3 -I ferramentas/gerar_simples_mod.py ferramentas/simples.json mod/scripts/geladeira_simples.lua
+### A fila
 
-# selos das categorias e ícone do mod (a partir da arte em ferramentas/icones/)
-uv run --no-project --with numpy --with pillow --with scipy python ferramentas/gerar_icones.py mod
-```
+A fila fica embaixo, no couro, em todas as páginas menos na Capa. Cada prato tem um sinal, e o motivo aparece quando algo dá errado.
+Clique num prato para tirá-lo, e use **Vai para** para escolher entre Inventário, Mão e Chão.
 
-A arte fica em [`ferramentas/icones/`](ferramentas/icones): um PNG por categoria (`carne.png`,
-`legume.png`…, mais `especifico.png`) e o `icone_mod.jpg`. As versões "meio" (Meia carne, Meio
-legume…) são geradas automaticamente a partir das inteiras. Para converter para o formato do jogo
-(`.tex`), o gerador usa o `TextureConverter` oficial do **Don't Starve Mod Tools** (Steam) quando
-ele está instalado.
+**Quer parar?** Mexa o personagem: a fila pausa na hora, e **Continuar** retoma. Enquanto as panelas cozinham, ande à vontade.
 
-## 🗂️ Estrutura
+<details>
+<summary><b>Perguntas comuns</b></summary>
 
-```
-mod/                       o mod em si (é esta pasta que vai para o jogo / Workshop)
-  modinfo.lua              nome, versão e configurações
-  modmain.lua              servidor (leitura das geladeiras, receitas) e cliente (teclas, RPC)
-  scripts/widgets/         o painel lateral e o conteúdo das abas
-  scripts/geladeira_*.lua  dados gerados (receitas, fogueira/varal, categorias)
-  images/                  selos das categorias
-  modicon.tex / .xml       ícone na lista de mods
-testes/                    testes fora do jogo e medição de desempenho
-ferramentas/               geradores dos dados e dos ícones
-  icones/                  a arte original dos selos e do ícone do mod
-docs/                      explicações técnicas
-```
+- **Outra pessoa mexeu na geladeira. E agora?** O mod esquece o que havia nela. Durante a fila o personagem confere de novo sozinho; fora dela, clique em Consultar.
+- **Por que o mod esqueceu uma geladeira?** Ele só percebe que alguém a abriu enquanto você está por perto. Longe demais, prefere esquecer a mostrar algo errado.
+- **E se faltar ingrediente?** O prato fica marcado como "Não deu certo" e a fila segue para o próximo.
+- **A panela já tem um prato pronto?** Se não houver outra livre, o personagem colhe e usa essa.
+- **E com o inventário cheio?** Ele faz mais viagens, levando um item por vez se precisar.
+- **A fogueira não assa.** Ela precisa estar acesa: o mod não põe combustível.
+- **O varal não é recolhido?** Não. Secar leva de 2 a 16 minutos, então o personagem só pendura, no máximo um item por gancho livre.
+- **Escolhi "Mão" e o prato só veio no fim.** Com o cursor ocupado o jogo não deixa abrir geladeiras, então ele espera a fila terminar.
+- **Pesa no jogo?** O trabalho pesado é dividido em pedaços de até ~4 ms por frame. [Como foi feito](docs/desempenho_14ms_para_4ms.md).
 
-## 🐛 Encontrou um bug? Tem uma ideia?
+</details>
 
-Abra uma [**issue**](../../issues/new/choose):
+### Configurações
 
-1. Clique em **Issues → New issue** e escolha **Bug** ou **Sugestão**.
-2. Para bugs, conte **o que você fez**, **o que esperava** e **o que aconteceu**. Prints ajudam muito!
-3. Se o jogo travou ou deu erro, anexe o log. Ele fica em
-   `Documentos/Klei/DoNotStarveTogether/client_log.txt` (e `master_server_log.txt`, se você é o host).
-4. Diga se estava jogando **sozinho, como host ou num servidor dedicado**, e se usava outros mods.
+| Opção | O que muda |
+|---|---|
+| **Tema** | Pergaminho, Escuro ou Sailor Moon |
+| **Idioma** | Automático (o dos nomes do jogo), Português ou English |
+| **Letra dos títulos** | A do tema ou a do jogo, se a do tema for difícil de ler |
+| **Tecla** e **Tecla da Cozinha** | As teclas que abrem o livro |
+| **Mostrar em** | Livro ou chat. No chat não há botões de consultar nem de preparar. |
+| **Alcance** | Raio do círculo: 12, 20 (padrão), 30 ou 40 |
+| **Incluir Caixa de Sal** | Conta a Caixa de Sal junto com as geladeiras |
 
-Pull requests também são bem-vindos. Rode os testes antes de enviar. 🙂
+## 🤝 Contribuir
 
-## ❤️ Gostou? Ajude o Ratatouille a crescer
+| Quero | Por onde começar |
+|---|---|
+| **Traduzir o mod** | Guia em [português](docs/traducoes/README.md) ou [English](docs/traducoes/README.en.md). Não precisa programar. |
+| **Criar um tema** | [Passo a passo](CONTRIBUTING.md#criar-um-tema) e o [guia de estilo](docs/guia_de_estilo/README.md) |
+| **Mexer no código** | [CONTRIBUTING.md](CONTRIBUTING.md), com os testes e a estrutura do projeto |
 
-Este mod é feito no tempo livre, por diversão e por amor ao Don't Starve. Se ele salvou o jantar
-da sua base, há várias formas de retribuir, e todas fazem diferença:
+## 🐛 Achou um bug ou teve uma ideia?
 
-- 🍲 **Compartilhe** com seus amigos e com o pessoal do seu servidor;
-- ⭐ **Avalie** na [Steam Workshop](#-instalação) e deixe um comentário: isso ajuda outros jogadores a encontrar o mod;
-- 🌟 **Dê uma estrela** aqui no GitHub;
-- 💡 **Sugira ideias** e **reporte bugs** nas [issues](../../issues): é assim que o mod evolui;
-- ☕ E, se quiser apoiar financeiramente, você pode **me pagar um café**:
+Abra uma [**issue**](../../issues/new/choose) contando **o que você fez**, **o que esperava** e **o que aconteceu**. Prints ajudam muito.
+
+- Diga se jogava sozinho, como host ou em servidor dedicado, e se usava outros mods.
+- Se o jogo travou, anexe o log: `Documentos/Klei/DoNotStarveTogether/client_log.txt`.
+
+## ❤️ Gostou?
+
+Este mod é feito no tempo livre, por amor ao Don't Starve. Se ele salvou o jantar da sua base, você pode:
+
+- ⭐ **favoritar e avaliar** na [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3841505024), o que ajuda outras pessoas a encontrá-lo;
+- 🍲 **mostrar** para quem joga com você;
+- 🌟 **dar uma estrela** aqui no GitHub;
+- ☕ **pagar um café**:
 
 <a href="https://buymeacoffee.com/marcospaulojs" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="45"></a>
 

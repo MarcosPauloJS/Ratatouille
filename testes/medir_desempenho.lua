@@ -1,6 +1,6 @@
--- Mede o custo do mod no PIOR caso: 3 geladeiras cheias com 27 tipos diferentes
--- de ingrediente + 30 mil outras entidades no mundo. Roda no Lua 5.1 interpretado
--- (sem JIT), o mesmo tipo de Lua do DST. Os tempos dependem da máquina.
+-- Mede o custo do mod no PIOR caso (com a TELA, motor.lua): 3 geladeiras cheias com 27 tipos diferentes
+-- de ingrediente, já consultadas. Roda no Lua 5.1 interpretado (sem JIT), o mesmo tipo de Lua
+-- do DST. Os tempos dependem da máquina, e aqui a parte em C++ da interface é um faz de conta em Lua.
 local dir = ...
 local real = _G
 local cooking = require("cooking")
@@ -9,91 +9,64 @@ local clock = os.clock
 -- 27 ingredientes de panela diferentes, com nome no jogo e comida de gente
 local escolhidos = {}
 for nome, _ in pairs(cooking.ingredients) do
-    if real.STRINGS.NAMES[nome:upper()] and #escolhidos < 27 then escolhidos[#escolhidos + 1] = nome end
+    if real.STRINGS.NAMES[nome:upper()] then escolhidos[#escolhidos + 1] = nome end
 end
-table.sort(escolhidos)
-local function item(prefab, n)
-    return { prefab = prefab, GetBasicDisplayName = function() return prefab end,
-             components = { stackable = { StackSize = function() return n end },
-                            edible = { foodtype = "VEGGIE", healthvalue = 1, hungervalue = 10, sanityvalue = 0 } } }
-end
-local ents = {}
+table.sort(escolhidos)                                       -- sempre os mesmos: a ordem de pairs muda
+
+local M = dofile(dir .. "/../testes/jogo_falso.lua")(dir, real)
+local S = M.S
 for g = 0, 2 do
-    local slots = {}
-    for k = 1, 9 do slots[k] = item(escolhidos[g * 9 + k], 10) end
-    ents[#ents + 1] = { prefab = "icebox", Transform = { GetWorldPosition = function() return g * 5, 0, 0 end },
-                        components = { container = { slots = slots } }, IsValid = function() return true end,
-                        HasTag = function(_, t) return t == "fridge" or t == "structure" end }
+    local itens = {}
+    for k = 1, 9 do itens[k] = { escolhidos[(g * 9 + k) * 2], 10 } end
+    S.Geladeira("g" .. g, g * 5, 0, itens)
 end
-for i = 1, 30000 do   -- árvores, pedras, bichos...: só custam a checagem
-    ents[#ents + 1] = { components = {}, IsValid = function() return true end, HasTag = function() return false end }
-end
+M.Ligar()
+local function Tempo(fn) local t0 = clock(); fn(); return (clock() - t0) * 1000 end
 
-local frames, pior_frame, total_servidor = 0, 0, 0
-local enviado
-local player = { userid = "u1", prefab = "wilson", IsValid = function() return true end,
-                 HasTag = function() return false end, components = {} }
-local G = setmetatable({
-    KEY_L = 108, KEY_K = 107, Ents = ents,
-    ChatHistory = { SendCommandResponse = function() end },
-    TheInput = { AddKeyUpHandler = function() end },
-    TheFrontEnd = { GetActiveScreen = function() return { name = "HUD" } end, PushScreen = function() end,
-                    PopScreen = function() end },
-    StartThread = function(fn)
-        local co = coroutine.create(fn)
-        while coroutine.status(co) ~= "dead" do
-            local t0 = clock()
-            assert(coroutine.resume(co))
-            local dt = clock() - t0
-            frames = frames + 1
-            total_servidor = total_servidor + dt
-            if dt > pior_frame then pior_frame = dt end
+print(string.format("Abrir o livro pela 1ª vez: %.1f ms", Tempo(M.teclas[108])))
+M.Dados().ao_apertar_botao("consultar")
+S.Avancar(20)
+M.painel:Fechar()
+S.Avancar(1)
+for vez = 1, 3 do
+    M.frames = {}
+    -- 2ª: mudou só uma quantidade; 3ª: nada mudou
+    if vez == 2 then S.J.slots[1] = S.Item(escolhidos[2], 1) end
+    local direto = Tempo(function() M.painel.opcoes.pedir(2) end)
+    local pior, total = 0, 0
+    if #M.frames == 0 then M.frames[1] = direto / 1000 end
+    for _, t in ipairs(M.frames) do pior, total = math.max(pior, t), total + t end
+    print(string.format("%s: %d pratos", ({ "1ª vez", "Mudou uma quantidade", "Nada mudou" })[vez], #M.Dados().abas[2].itens))
+    print(string.format("  tempo total de CPU: %.0f ms, espalhado em %d frames (~%.1f s a 30 FPS)", total * 1000, #M.frames, #M.frames / 30))
+    print(string.format("  pior frame: %.1f ms  (a 30 FPS cada frame tem 33 ms)", pior * 1000))
+end
+M.teclas[107]()
+for i, nome in ipairs({ "Ingredientes", "Cozinha", "Grimório", "Legenda", "Capa" }) do
+    print(string.format("Aba %s: %.1f ms na 1ª vez, %.1f ms nas próximas", nome, Tempo(function() M.Aba(i) end), Tempo(function() M.Aba(i) end)))
+end
+-- Cliques na receita: o que mais demora (tudo num frame só)
+M.Aba(2)
+do
+    local pior = { t = 0 }
+    for _, e in ipairs(M.Dados().abas[2].itens) do
+        if e.grupo == "panela" then
+            local function Medir(o_que, fn)
+                local t = Tempo(fn)
+                if t > pior.t then pior = { t = t, o_que = o_que, nome = e.nome } end
+            end
+            Medir("abrir", function() M.Dados().ao_abrir(e) end)
+            Medir("versões", M.Dados().ao_abrir_versoes)
+            Medir("fechar versões", M.Dados().ao_abrir_versoes)
+            Medir("automático", function() M.Dados().ao_apertar_botao("automatico") end)
+            Medir("colocar na fila", function() M.Dados().ao_apertar_botao("colocar") end)
+            M.Dados().ao_apertar_botao("limpar")
         end
-    end,
-    Yield = coroutine.yield,
-    SpawnPrefab = function() return nil end,
-    Asset = function(tipo, arq) return { tipo = tipo, arq = arq } end,
-    ThePlayer = {},   -- outro jogador: a resposta vai por RPC (medimos o tamanho)
-}, { __index = real })
-local handlers = {}
-local env = setmetatable({
-    GLOBAL = G, MODROOT = "../mods/Ratatouille/", GetModConfigData = function(k) return ({ key = "KEY_L", key_receitas = "KEY_K", range = 0,
-        include_saltbox = true, display = "janela" })[k] end,
-    require = function(n)
-        if n == "widgets/geladeira_painel" then return function() return {} end end
-        if n == "geladeira_receitas" or n == "geladeira_simples" or n == "geladeira_categorias" then return dofile(dir .. "/scripts/" .. n .. ".lua") end
-        return real.require(n)
-    end,
-    AddClientModRPCHandler = function(_, _, f) handlers.cliente = f end,
-    AddModRPCHandler = function(_, n, f) handlers[n] = f end,
-    AddClassPostConstruct = function() end,
-    AddComponentPostInit = function() end,
-    SendModRPCToClient = function(_, _, texto) enviado = texto end,
-    GetClientModRPC = function() end, GetModRPC = function(_, n) return n end,
-    SendModRPCToServer = function() end,
-    pairs = pairs, ipairs = ipairs, print = print, math = math, table = table, type = type,
-    string = string, tostring = tostring, Class = function() end,
-}, { __index = function(_, k) error("global inexistente no modmain: " .. tostring(k), 2) end })
-local main = assert(loadfile(dir .. "/modmain.lua")); setfenv(main, env); main()
-
--- SERVIDOR: um pedido completo
-handlers.pedir(player, "gcbp", 2)
-print(string.format("SERVIDOR  %d tipos na geladeira, %d entidades no mundo", #escolhidos, #ents))
-print(string.format("  tempo total de CPU: %.0f ms, espalhado em %d frames", total_servidor * 1000, frames))
-print(string.format("  pior frame: %.1f ms  (a 30 FPS cada frame tem 33 ms)", pior_frame * 1000))
-print(string.format("  a janela abre depois de ~%.1f s a 30 FPS", frames / 30))
-print(string.format("  mensagem enviada ao jogador: %.1f KB", #enviado / 1024))
-
--- CLIENTE: receber a mensagem e montar as abas (inclui carregar a aba Todas na 1ª vez)
-collectgarbage("collect")
-local mem0 = collectgarbage("count")
-local t0 = clock()
-handlers.cliente(enviado)
-local t1 = clock()
-handlers.cliente(enviado)
-local t2 = clock()
-collectgarbage("collect")
-print("CLIENTE")
-print(string.format("  1ª vez que abre: %.0f ms (carrega as 175 receitas da aba Todas)", (t1 - t0) * 1000))
-print(string.format("  próximas vezes: %.0f ms", (t2 - t1) * 1000))
-print(string.format("  memória que fica ocupada: ~%.0f KB", collectgarbage("count") - mem0))
+    end
+    print(string.format("Receita, clique mais lento: %.1f ms (%s em %s)", pior.t, pior.o_que, pior.nome))
+end
+-- O que roda o tempo todo, com o livro fechado
+M.painel:Fechar()
+for _, p in ipairs({ S.periodicas[1], S.periodicas[2] }) do
+    local t = Tempo(function() for _ = 1, 500 do p.fn() end end) / 500
+    print(string.format("Tarefa de fundo: %.3f ms a cada %.1f s", t, p.t or p.intervalo or 0))
+end

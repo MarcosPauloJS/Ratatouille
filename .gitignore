@@ -5,3 +5,5 @@ __pycache__/
 .venv/
 # prévias de ícones
 *.previa.png
+# prévias das telas (testes/ver_tela.py)
+previas/

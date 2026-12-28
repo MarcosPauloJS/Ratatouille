@@ -1,7 +1,10 @@
 """Extrai receitas simples (assar na fogueira e secar no varal) rodando os prefabs oficiais
 com uma entidade falsa que registra os componentes.
 
-uso: python -I extract_simple.py <scripts_dir> <receitas.json> <out_simples.json>
+uso: python -I extract_simple.py <scripts_dir> <receitas.json> <out_simples.json> [out_comidas.json]
+
+O último argumento (opcional) grava vida/fome/sanidade e o tipo de TUDO que é comestível:
+é a entrada do gerar_comidas_mod.py.
 """
 import json
 import re
@@ -194,6 +197,11 @@ for raw, it in sorted(items.items()):
         })
 
 OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+if len(sys.argv) > 4:
+    comidas = {k: {"h": stats(k)["h"], "u": stats(k)["u"], "s": stats(k)["s"], "ty": it.get("foodtype")}
+               for k, it in sorted(items.items()) if "health" in it and not SKIP.search(k)}
+    Path(sys.argv[4]).write_text(json.dumps(comidas, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("comidas:", len(comidas))
 print("receitas simples:", len(out), "fogueira:", sum(o["m"] == "fogueira" for o in out), "varal:", sum(o["m"] == "varal" for o in out))
 for k in ["batwing", "meat", "carrot", "berries", "monstermeat", "egg", "fish", "smallmeat"]:
     for o in out:

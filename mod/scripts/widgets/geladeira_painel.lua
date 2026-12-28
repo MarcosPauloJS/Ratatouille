@@ -1,86 +1,116 @@
--- Painel lateral do mod Ratatouille, no estilo do menu de craft do jogo.
--- O painel desliza da borda DIREITA (o menu de craft usa a esquerda). Ele é aberto por
--- um botão-gatilho com o ícone da geladeira, que fica por padrão no canto inferior
--- direito, logo acima do botão do mapa, e pode ser ARRASTADO para qualquer lugar
--- (a posição fica salva). Também abre/fecha com L/K.
+-- Painel do mod Ratatouille: abre, fecha e arrasta o livro (widgets/geladeira_conteudo).
+-- O livro desliza da borda DIREITA. Ele é aberto por um livrinho fechado (o gatilho), que fica
+-- por padrão no canto inferior direito, logo acima do botão do mapa, e pode ser ARRASTADO para
+-- qualquer lugar (a posição fica salva). Também abre/fecha com L/K.
+-- O livro aberto também é arrastável: segure uma aba ou qualquer parte vazia (posição salva à parte).
 -- É um Widget do HUD, não uma tela modal: o jogador continua andando, atacando e
--- interagindo com o mundo com o painel aberto. Só a caixa de busca segura o teclado,
+-- interagindo com o mundo com ele aberto. Só a caixa de busca segura o teclado,
 -- e só enquanto se digita nela (o jogo bloqueia o movimento quando há texto sendo
 -- editado: PlayerHud:HasInputFocus).
-local Widget     = require "widgets/widget"
-local TEMPLATES  = require "widgets/redux/templates"
-local Image      = require "widgets/image"
-local Text       = require "widgets/text"
-local GeladeiraConteudo = require "widgets/geladeira_conteudo"
+local Widget = require "widgets/widget"
+local Livro  = require "widgets/geladeira_conteudo"
+local P      = require "widgets/geladeira_pecas"
+local T      = require("geladeira_textos").T
 
--- Medidas no espaço do right_root do HUD. O painel é só o pergaminho (470 x 640 unidades,
--- encolhido para 70%), sem moldura em volta: a largura visível é a do próprio papel.
-local PERGAMINHO_L    = 470
-local PERGAMINHO_A    = 640
-local ESCALA          = 0.77         -- era 0.7; aumentado 10% (igual ao geladeira_conteudo)
-local LARGURA_VISIVEL = PERGAMINHO_L * ESCALA
-local MARGEM          = 30           -- espaço até a borda direita da tela
-local DESLOCAMENTO_Y  = -35          -- abaixo do meio: as abas não encostam no minimapa/relógio
+-- Medidas no espaço do right_root do HUD
+local LARGURA_VISIVEL = Livro.LARGURA * Livro.ESCALA
+local ALTURA_VISIVEL  = Livro.ALTURA * Livro.ESCALA
+local MARGEM          = 14           -- espaço até a borda direita da tela
 local TEMPO_ANIMACAO  = 0.25         -- igual ao menu de craft
 
 -- Gatilho: no bottomright_root (mesmo canto do botão do mapa, que fica em (-60, 70))
-local GATILHO_PADRAO  = Vector3(-60, 160, 0)
-local GATILHO_LADO    = 64
+local GATILHO_PADRAO  = Vector3(-60, 176, 0)
+local GATILHO_L, GATILHO_A = 72, 98
 local ARRASTO_MINIMO  = 8            -- pixels: menos que isso é clique, não arrasto
 local ARQUIVO_POSICAO = "ratatouille_botao"
+local ARQUIVO_PAINEL  = "ratatouille_livro"
 
 local GeladeiraPainel = Class(Widget, function(self, opcoes)
     Widget._ctor(self, "GeladeiraPainel")
     self.opcoes = opcoes               -- { pedir = function(aba), raiz_gatilho = widget }
     self.aberto = false
 
-    -- Fechado: ui_root em x=0 com o conteúdo além da borda direita, e ESCONDIDO
+    -- Fechado: ui_root em x=0 com o livro além da borda direita, e ESCONDIDO
     -- (nada aparece na tela). Aberto: aparece e desliza para a esquerda.
-    self.pos_fechado = Vector3(0, DESLOCAMENTO_Y, 0)
-    self.pos_aberto = Vector3(-(LARGURA_VISIVEL + 2 * MARGEM), DESLOCAMENTO_Y, 0)
+    self.pos_fechado = Vector3(0, 0, 0)
+    self.pos_aberto = Vector3(-(LARGURA_VISIVEL + 2 * MARGEM), 0, 0)
     self.x_conteudo = LARGURA_VISIVEL / 2 + MARGEM
 
     self.ui_root = self:AddChild(Widget("geladeira_ui_root"))
     self.ui_root:SetPosition(self.pos_fechado:Get())
     self.ui_root:Hide()
 
-    -- Enquanto os primeiros dados não chegam: o mesmo pergaminho com "Calculando..."
-    self.carregando = self.ui_root:AddChild(Widget("carregando"))
-    self.carregando:SetPosition(self.x_conteudo, 0)
-    self.carregando:SetScale(ESCALA)
-    local papel = self.carregando:AddChild(Image("images/quagmire_recipebook.xml", "quagmire_recipe_menu_bg.tex"))
-    papel:ScaleToSize(PERGAMINHO_L, PERGAMINHO_A)
-    self.carregando:AddChild(Text(HEADERFONT, 28, "Calculando...", UICOLOURS.BROWN_DARK))
-
     self:CriarGatilho(opcoes.raiz_gatilho or self)
+    self:CarregarPosicao(ARQUIVO_PAINEL, function(x, y) self.pos_aberto = Vector3(x, y, 0) end)
 end)
 
 ---------------------------------------------------------------------------
--- Gatilho arrastável
+-- Gatilho arrastável: a miniatura da capa, com um balão que diz como está a fila
 ---------------------------------------------------------------------------
 function GeladeiraPainel:CriarGatilho(raiz)
-    local atlas = GetInventoryItemAtlas("icebox.tex", true)
-    local g = raiz:AddChild(TEMPLATES.StandardButton(nil, atlas and "" or "Gel.",
-        { GATILHO_LADO, GATILHO_LADO }, atlas and { atlas, "icebox.tex" } or nil))
+    local g = P.Botao(raiz, "gatilho", 0, 0, GATILHO_L, GATILHO_A, nil, { cresce = 1.06 })
     g:SetPosition(GATILHO_PADRAO:Get())
-    g:SetHoverText("Geladeira (L / K) - arraste para mover", { offset_y = 50 })
+    g:SetHoverText(T "dica_gatilho", { offset_y = 68 })
     self.gatilho = g
+    g.balao = P.Balao(g, 2, -58, 1)                -- no canto de cima, à direita
 
     -- Clique abre; segurar e mover arrasta. O botão trata o próprio controle de
     -- "aceitar" (clique esquerdo) para distinguir as duas coisas.
     g.OnControl = function(_, control, down)
         if control ~= CONTROL_ACCEPT then return false end
-        if down then self:ComecarArrasto() else self:TerminarArrasto() end
+        if down then
+            self:ComecarArrasto({
+                widget = g,
+                limitar = function(x, y) return self:LimitarNaTela(x, y) end,
+                ao_mover = function(x, y) self:SalvarPosicao(ARQUIVO_POSICAO, x, y) end,
+                ao_clicar = function()
+                    if self.aberto then self:Fechar() else self:Abrir(self.ultima_aba or 1) end
+                end })
+        else
+            self:TerminarArrasto()
+        end
         return true
     end
 
-    self:CarregarPosicaoGatilho()
+    self:CarregarPosicao(ARQUIVO_POSICAO, function(x, y) g:SetPosition(self:LimitarNaTela(x, y)) end)
+end
+
+function GeladeiraPainel:AtualizarGatilho(fila)
+    P.PorBalao(self.gatilho.balao, fila)
+end
+
+---------------------------------------------------------------------------
+-- Livro arrastável, pelas abas e pelas partes vazias
+---------------------------------------------------------------------------
+-- ao_clicar: o que fazer se soltar sem mover (trocar de aba)
+function GeladeiraPainel:Segurar(ao_clicar, apertado)
+    if not apertado then return self:TerminarArrasto() end
+    self:ComecarArrasto({
+        widget = self.ui_root,
+        limitar = function(x, y) return self:LimitarPainel(x, y) end,
+        ao_mover = function(x, y)
+            self.pos_aberto = Vector3(x, y, 0)
+            self:SalvarPosicao(ARQUIVO_PAINEL, x, y)
+        end,
+        ao_clicar = ao_clicar })
+end
+
+-- O livro não sai pelos lados, e as abas (à direita, em cima) nunca somem em cima ou embaixo.
+-- Origem: meio da borda direita da tela.
+function GeladeiraPainel:LimitarPainel(x, y)
+    local w, h = TheSim:GetScreenSize()
+    local escala = self:PixelsPorUnidade(self.ui_root)
+    local meia_l, meia_a, meia_tela = LARGURA_VISIVEL / 2, ALTURA_VISIVEL / 2, h / escala / 2
+    local cx = math.min(-meia_l, math.max(-(w / escala) + meia_l, x + self.x_conteudo))
+    y = math.min(math.max(0, meia_tela - meia_a), math.max(-meia_tela - meia_a + 160, y))
+    return cx - self.x_conteudo, y, 0
 end
 
 -- Quantos pixels da tela valem 1 unidade do HUD neste canto (resolução + tamanho do HUD).
--- Medido na hora, comparando a posição na tela com a posição local do próprio gatilho.
-function GeladeiraPainel:PixelsPorUnidade()
-    local g, pai = self.gatilho, self.gatilho.parent
+-- Medido na hora, comparando a posição na tela com a posição local do próprio widget.
+function GeladeiraPainel:PixelsPorUnidade(widget)
+    local g = widget or self.gatilho
+    local pai = g.parent
     local local_x = g:GetPosition().x
     if pai ~= nil and math.abs(local_x) > 1 then
         local medido = (g:GetWorldPosition().x - pai:GetWorldPosition().x) / local_x
@@ -90,17 +120,22 @@ function GeladeiraPainel:PixelsPorUnidade()
     return math.min(w / RESOLUTION_X, h / RESOLUTION_Y, MAX_HUD_SCALE)   -- plano B
 end
 
-function GeladeiraPainel:ComecarArrasto()
+-- alvo = { widget, limitar(x, y), ao_mover(x, y) ao soltar, ao_clicar() se não chegou a mover }
+function GeladeiraPainel:ComecarArrasto(alvo)
     if self.arrasto ~= nil then return end
     local mx, my = TheInput:GetScreenPosition():Get()
-    local pos = self.gatilho:GetPosition()
-    self.arrasto = { mx = mx, my = my, x = pos.x, y = pos.y, escala = self:PixelsPorUnidade(), moveu = false }
+    local pos = alvo.widget:GetPosition()
+    self.arrasto = { alvo = alvo, mx = mx, my = my, x = pos.x, y = pos.y,
+                     escala = self:PixelsPorUnidade(alvo.widget), moveu = false }
     self.arrasto.mover = TheInput:AddMoveHandler(function(x, y)
         local a = self.arrasto
         if a == nil then return end
         if not a.moveu and math.abs(x - a.mx) + math.abs(y - a.my) < ARRASTO_MINIMO then return end
-        a.moveu = true
-        self.gatilho:SetPosition(self:LimitarNaTela(a.x + (x - a.mx) / a.escala, a.y + (y - a.my) / a.escala))
+        if not a.moveu then
+            a.moveu = true
+            alvo.widget:CancelMoveTo()           -- pegou o painel ainda deslizando
+        end
+        alvo.widget:SetPosition(alvo.limitar(a.x + (x - a.mx) / a.escala, a.y + (y - a.my) / a.escala))
     end)
     -- Soltar o botão em qualquer lugar termina o arrasto (o mouse pode sair de cima do botão)
     self.arrasto.soltar = TheInput:AddMouseButtonHandler(function(botao, apertado)
@@ -108,16 +143,17 @@ function GeladeiraPainel:ComecarArrasto()
     end)
 end
 
-function GeladeiraPainel:TerminarArrasto()
+function GeladeiraPainel:TerminarArrasto(cancelado)
     local a = self.arrasto
     if a == nil then return end
     self.arrasto = nil
     if a.mover then a.mover:Remove() end
     if a.soltar then a.soltar:Remove() end
     if a.moveu then
-        self:SalvarPosicaoGatilho()
-    else
-        if self.aberto then self:Fechar() else self:Abrir(self.ultima_aba or 1) end
+        local p = a.alvo.widget:GetPosition()
+        a.alvo.ao_mover(p.x, p.y)
+    elseif not cancelado and a.alvo.ao_clicar ~= nil then
+        a.alvo.ao_clicar()
     end
 end
 
@@ -125,22 +161,20 @@ end
 function GeladeiraPainel:LimitarNaTela(x, y)
     local w, h = TheSim:GetScreenSize()
     local escala = self:PixelsPorUnidade()
-    local meio = GATILHO_LADO / 2
-    x = math.max(-(w / escala) + meio, math.min(-meio, x))
-    y = math.max(meio, math.min((h / escala) - meio, y))
+    x = math.max(-(w / escala) + GATILHO_L / 2, math.min(-GATILHO_L / 2, x))
+    y = math.max(GATILHO_A / 2, math.min((h / escala) - GATILHO_A / 2, y))
     return x, y, 0
 end
 
-function GeladeiraPainel:SalvarPosicaoGatilho()
-    local p = self.gatilho:GetPosition()
-    TheSim:SetPersistentString(ARQUIVO_POSICAO, string.format("%.1f,%.1f", p.x, p.y), false)
+function GeladeiraPainel:SalvarPosicao(arquivo, x, y)
+    TheSim:SetPersistentString(arquivo, string.format("%.1f,%.1f", x, y), false)
 end
 
-function GeladeiraPainel:CarregarPosicaoGatilho()
-    TheSim:GetPersistentString(ARQUIVO_POSICAO, function(ok, texto)
+function GeladeiraPainel:CarregarPosicao(arquivo, usar)
+    TheSim:GetPersistentString(arquivo, function(ok, texto)
         if not ok or texto == nil or self.gatilho == nil then return end
         local x, y = texto:match("^(%-?[%d%.]+),(%-?[%d%.]+)$")
-        if x and y then self.gatilho:SetPosition(self:LimitarNaTela(tonumber(x), tonumber(y))) end
+        if x and y then usar(tonumber(x), tonumber(y)) end
     end)
 end
 
@@ -157,7 +191,7 @@ local function Som(nome)
     end
 end
 
--- Abre na aba indicada e pede dados novos ao servidor (o mundo pode ter mudado)
+-- Abre na aba indicada e pede dados novos (o mundo pode ter mudado)
 function GeladeiraPainel:Abrir(aba)
     self.ultima_aba = aba or self.ultima_aba or 1
     if not self.aberto then
@@ -165,11 +199,13 @@ function GeladeiraPainel:Abrir(aba)
         self.gatilho:Hide()                -- aberto, o gatilho não fica por cima de nada
         if self.gatilho.hovertext_root ~= nil then self.gatilho.hovertext_root:Hide() end   -- dica não fica presa
         self.ui_root:Show()
+        -- a tela pode ter mudado de tamanho desde que a posição foi salva
+        self.pos_aberto = Vector3(self:LimitarPainel(self.pos_aberto.x, self.pos_aberto.y))
         self.ui_root:MoveTo(self.ui_root:GetPosition(), self.pos_aberto, TEMPO_ANIMACAO)
         Som("dontstarve/HUD/craft_open")
     end
     if self.conteudo ~= nil then
-        self.conteudo:MostrarAba(self.ultima_aba)
+        if self.conteudo.aba_indice ~= self.ultima_aba then self.conteudo:MostrarAba(self.ultima_aba) end
         self.conteudo:AvisarCarregando()
     end
     self.opcoes.pedir(self.ultima_aba)
@@ -177,10 +213,13 @@ end
 
 function GeladeiraPainel:Fechar()
     if not self.aberto then return end
+    if self.arrasto ~= nil then self:TerminarArrasto(true) end
     self.aberto = false
+    if self.conteudo ~= nil then self.ultima_aba = self.conteudo.aba_indice end
     self:ClearFocus()                      -- solta a caixa de busca, se estiver digitando
     if self.conteudo ~= nil then self.conteudo:Destacar(nil) end   -- apaga o destaque no mundo
     self.gatilho:Show()
+    self.pos_fechado = Vector3(0, self.pos_aberto.y, 0)      -- sai reto para a direita
     self.ui_root:MoveTo(self.ui_root:GetPosition(), self.pos_fechado, TEMPO_ANIMACAO, function()
         -- terminou de sair: esconde tudo (nada do painel fica visível na borda)
         if not self.aberto then self.ui_root:Hide() end
@@ -192,7 +231,7 @@ end
 function GeladeiraPainel:Alternar(aba)
     if not self.aberto then
         self:Abrir(aba)
-    elseif self.conteudo ~= nil and self.conteudo.aba_indice ~= aba and self.conteudo.dados.abas[aba] ~= nil then
+    elseif self.conteudo ~= nil and self.conteudo.aba_indice ~= aba then
         self.ultima_aba = aba
         self.conteudo:MostrarAba(aba)
     else
@@ -200,26 +239,22 @@ function GeladeiraPainel:Alternar(aba)
     end
 end
 
--- Chegaram dados do servidor: troca o conteúdo (busca, ordem e filtros vêm do estado compartilhado)
+-- Chegaram os dados: monta o livro na primeira vez; depois só troca o que está escrito nele
 function GeladeiraPainel:MostrarDados(d)
     d.ao_fechar = function() self:Fechar() end
-    d.ao_atualizar = function(aba)
-        if self.conteudo ~= nil then self.conteudo:AvisarCarregando() end
-        self.opcoes.pedir(aba or self.ultima_aba or 1)
+    d.ao_segurar = function(ao_clicar, apertado) self:Segurar(ao_clicar, apertado) end
+    if self.conteudo == nil then
+        self.conteudo = self.ui_root:AddChild(Livro(d))
+        self.conteudo:SetPosition(self.x_conteudo, 0)
+    else
+        self.conteudo:Receber(d)
     end
-    if self.conteudo ~= nil then self.conteudo:Kill() end
-    if self.carregando ~= nil then
-        self.carregando:Kill()
-        self.carregando = nil
-    end
-    self.conteudo = self.ui_root:AddChild(GeladeiraConteudo(d))
-    self.conteudo:SetPosition(self.x_conteudo, 0)
-    self.ultima_aba = self.conteudo.aba_indice
+    self:AtualizarGatilho(d.fila)
 end
 
 -- O gatilho mora em outra raiz do HUD; quando o painel morre, ele vai junto
 function GeladeiraPainel:Kill()
-    if self.arrasto ~= nil then self:TerminarArrasto() end
+    if self.arrasto ~= nil then self:TerminarArrasto(true) end
     if self.gatilho ~= nil then self.gatilho:Kill(); self.gatilho = nil end
     Widget.Kill(self)
 end

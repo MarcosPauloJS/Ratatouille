@@ -259,7 +259,7 @@ def lista(xs):
 
 
 linhas = ["-- GERADO por receitas/gerar_receitas_mod.py a partir do cooking.lua do jogo. Não edite à mão.",
-          "-- usa: ingredientes que aparecem em alguma combinação em que o prato vence (busca da aba Todas).",
+          "-- usa: ingredientes que aparecem em alguma combinação em que o prato vence (busca da aba Grimório).",
           "-- exemplo: uma combinação que funciona (a do livro de receitas do jogo, quando existe).",
           "-- cat: item do exemplo que pode ser trocado por qualquer outro da mesma categoria -> id (geladeira_categorias.lua).",
           "return {"]
@@ -276,7 +276,7 @@ print(f"{len(pratos)} pratos -> {OUT} ({OUT.stat().st_size} bytes); "
 usadas = {c for d in pratos.values() for c in d["cat"].values()}
 cru = lambda y: not (y.endswith(("_cooked", "_dried")) or y.startswith("cooked"))
 saida_cat = ["-- GERADO por receitas/gerar_receitas_mod.py. Não edite à mão.",
-             "-- Categorias de ingrediente da aba Todas. itens: exemplos que valem exatamente isso.",
+             "-- Categorias de ingrediente da aba Grimório. itens: exemplos que valem exatamente isso.",
              "return {"]
 for tag, (cid, nome_cat, nome_meio) in CATEG.items():
     for id_, nome_, valor in ((cid, nome_cat, 1), ("meio_" + cid, nome_meio, 0.5)):
