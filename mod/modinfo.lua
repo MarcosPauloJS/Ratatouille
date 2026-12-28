@@ -51,7 +51,7 @@ author = "Marcos"
 -- Durante o desenvolvimento NÃO mude a versão com o mundo aberto: o c_reset() derruba
 -- o mundo (SERVER_MODS_NOT_ON_WORKSHOP) quando a versão no disco difere da carregada.
 -- Troque só entre lançamentos, com o jogo fechado.
-version = "1.0.0"
+version = "2.0.0"
 api_version = 10
 
 -- ícone na lista de mods (gerado por ferramentas/gerar_icones.py)

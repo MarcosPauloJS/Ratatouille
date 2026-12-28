@@ -34,8 +34,8 @@ e ele pega os ingredientes, põe na panela e colhe, uma fila inteira de uma vez.
 
 **Pela Steam (recomendado):** [assine na Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3841505024) e ative em **Mods**, no menu principal.
 
-**Manual, para testar a versão do GitHub:** copie a pasta [`mod/`](mod) para `Don't Starve Together/mods/` com o nome `Ratatouille` e ative em **Mods**.
-Ela pode estar à frente da versão da Workshop.
+**Manual:** baixe o `.zip` em [**Releases**](../../releases), extraia a pasta `Ratatouille` em `Don't Starve Together/mods/` e ative em **Mods**.
+A versão do GitHub pode estar à frente da que está na Workshop.
 
 > Alguns servidores proíbem mods que controlam o personagem. Respeite as regras de onde você joga.
 
